@@ -8,7 +8,7 @@ const app = express();
 app.use(cors({
   origin: [
     "http://localhost:3000",
-    "https://ai-powered-csv-importer.vercel.app" // apna actual Vercel URL yahan daalo
+    "https://ai-powered-csv-importer-six.vercel.app"
   ]
 }));
 app.use(express.json());
